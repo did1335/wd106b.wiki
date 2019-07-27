@@ -1,4 +1,4 @@
-# Table Style
+## Table Style
 ```CSS
 <style>    
     table { 
