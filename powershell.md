@@ -1,3 +1,4 @@
+##  執行js檔案
 ```powershell
 PS C:\Users\did13\Documents\GitHub\wd106b> cd .\example\04-nodejs
 PS C:\Users\did13\Documents\GitHub\wd106b\example\04-nodejs> ls
